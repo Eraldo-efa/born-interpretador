@@ -1,0 +1,70 @@
+New born busca retomar a construção e organização do projeto born v,01, apontando as ações efetivas e orientando para novas ações no sentido de aprimorar para uma linha de simplificação e eficiência em uma direção minimalista para uma nova retomada em direção a ações de complexidade e aperfeiçoamento integral.
+
+O Glossário do projeto born - inicial.
+# BORN GLOSSARY
+# Use este arquivo para documentar seus próprios comandos.
+# Atualmente o sistema reconhece:
+# gerar [arquivo] -> Cria o arquivo e pastas necessárias.
+# login -> Dispara a criação de HTML e CSS de login.
+
+O uso do # indica que este comando é um comentário.
+
+o comando:
+
+gerar "arquivo" irá criar um arquivo sem extensão definida. Com o direito do 'mause' abrir com...
+Born > gerar [arquivo]
+>> Arquivo '[arquivo]' gerado. idem com a diferença que com aspas irá aparecer apenas o no do arquivo dentro das aspas e com colchete irá aparecer também os colchetes.
+
+Born > gerar [arquivo] ->
+Erro ao criar arquivo: [Erro 22] Invalid argument: '[arquivo] ->'
+
+Born > login
+Comando não reconhecido.
+
+Born > gerar login
+>> Arquivo 'login' gerado.
+
+IA: Detectado padrão de LOGIN. Gerando estrutura completa...
+>> Arquivo 'login.html' gerado.
+A pasta 'css' não existe. Criar? (s/n): s
+>> Pasta 'css' criada.
+>> Arquivo 'css/login.css' gerado.
+
+Born >
+
+Deveria haver uma comando para iniciar com uma pasta. 
+
+ex: Born > "gerar "pasta""; não arquivo pasta mas abrir {"pasta"} ou algo assim. Born > gerar {"pasta"}  e/ou criar pasta 'new_born' comandos para iniciar do born para comandos de localização dos diretórios, pastas, arquivos, conteúdo dos arquivos, salvar, salvar como... abrir, fechar(sair)...
+
+Born > criar pasta 'new_born'
+Comando não reconhecido.
+
+Born >
+
+Born > ajuda
+Comandos: gerar 'nome', sair, ajuda
+
+born. Construindo uma linguagem
+implementando novas interfaces de linhas de comando - born como forma de entender como a computação funciona desde o "ninho", local onde 0 OvO de metal irá gerar a pasta inicial do projeto, os arquivos e os conteúdos do projeto.
+
+Caminhos para a implementação das novas ações Linguagem
+1. Interpretador de Comandos (Shell):
+Você cria um programa que aceita comandos específicos (como criar_pasta ou limpar) e executa tarefas no sistema operacional. É como criar novos complementos para o terminal personalizado born(news born).
+2. Linguagem Interpretada (Scripting):
+Definida a sintaxe (ex: exibir "Olá") e cria um programa que lê esse texto, traduz o que ele significa e executa a ação em tempo real.
+3. Compilador:
+O nível mais profundo. Você transforma o seu código em algo que o computador entende diretamente (código de máquina ou bytecode).
+
+A jornada deve desenvolver:
+
+1. Aprimorar o Design da Sintaxe: Redefinindo como a linguagem vai "parecer". Quais palavras-chave usar? Terá parênteses ou será baseada em recuo? Ajuda > Comandos: gerar 'nome', sair, ajuda ...
+
+2. O Analisador Léxico, glossário (Lexer) : Aprender como o computador "lê" o texto e o quebra em peças menores chamadas tokens.
+
+3. O Interpretador Básico: Criado o motor simples que reconheça comandos e executa uma função específica. Born > ""
+
+
+
+
+
+

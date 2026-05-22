@@ -1,0 +1,25 @@
+# =====================================================================
+#                      NEW BORN SINTAXE MANUAL v4.0
+# =====================================================================
+# OPERAÇÕES DE DIRETÓRIO:
+# p: "pasta"           -> Cria pasta simples
+# p: "p1/p2" -pai      -> Cria pastas e subpastas em cascata
+# >> "pasta"           -> Entra na pasta
+# <<                   -> Retorna para a pasta anterior
+# onde                 -> Exibe o caminho lógico relativo
+# onde_real            -> Resolve links simbólicos (caminho físico real)
+#
+# MANIPULAÇÃO DE ARQUIVOS:
+# f: "arquivo.ext"     -> Cria arquivo vazio (ou atualiza data de edição)
+# ver: "arquivo"       -> Exibe o conteúdo de um arquivo na tela
+# escrever: "aq" "txt" -> Reescreve dados persistidos em lote
+# copiar: "or" "dest"  -> Duplica arquivos ou pastas (usar -r para pastas)
+# mover: "or" "dest"   -> Move ou renomeia elementos do sistema
+# limpar: "alvo"       -> Exclui arquivos (usar -r para remoção de pastas)
+#
+# AUTOMATIZAÇÃO:
+# executar: "sc.brn"   -> Roda sequência de comandos gravados no arquivo
+# desfazer             -> Apaga a última criação estrutural da sessão
+# *                    -> Exibe mapa visual (-t para tamanho, -o para ordenar)
+# hora:                -> Sincroniza e exibe data/hora do sistema
+# sair                 -> Fecha o interpretador

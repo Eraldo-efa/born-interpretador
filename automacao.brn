@@ -1,0 +1,14 @@
+# --- SCRIPT DE AUTOMAÇÃO BORN v2.0 ---
+# Comandos internos testando gerenciamento de subdiretórios
+p: "modulo_teste"
+>> "modulo_teste"
+f: "index.html"
+
+# Execução de persistência de dados no banco de dados texto puro
+sql: CREATE TABLE estoque (produto TEXT, qtd TEXT);
+sql: INSERT INTO estoque VALUES ('Microcontrolador', '50');
+sql: SELECT * FROM estoque;
+
+# Retorno à rota raiz e verificação
+<<
+*

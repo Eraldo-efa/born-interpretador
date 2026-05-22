@@ -1,0 +1,11 @@
+# Cache do interpretador Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários de build do PyInstaller
+build/
+dist/
+*.spec
+
+# Banco de dados local gerado em tempo de execução
+*.db
